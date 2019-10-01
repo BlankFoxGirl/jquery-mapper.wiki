@@ -1,0 +1,2 @@
+Project Author: Sarah Jabado of [Jabado Pty Ltd](https://jabado.com.au)
+I release this code to you in hopes to create a piece of work that makes the integration of Google Maps an absolute cake walk, complete with different template and completely customisable, easy to modify source code.
